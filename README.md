@@ -6,6 +6,7 @@ FinGuard is a robust financial monitoring system designed to detect anomalous tr
 This project demonstrates core backend engineering concepts including **Multithreading**, **Strategy Design Pattern**, and **NoSQL Database Integration**.
 
 ## Key Features
+- **High-Performance Architecture**: Implements **Producer-Consumer Pattern** using `BlockingQueue` to decouple transaction generation from analysis, ensuring thread stability under high load.
 - **Real-Time Simulation**: Generates synthetic transaction streams to mimic a live financial network.
 - **Smart Anomaly Detection**: Uses the **Strategy Pattern** to apply dynamic rules:
     - High-Value Transactions (> $10,000)
@@ -22,7 +23,7 @@ This project demonstrates core backend engineering concepts including **Multithr
 - **Database**: MongoDB
 - **Build Tool**: Maven
 - **GUI**: Java Swing (Thread-safe implementation)
-- **Concepts**: Multithreading, OOP Design Patterns, Event-Driven Architecture.
+- **Concepts**: Producer-Consumer Pattern, BlockingQueue, Strategy Pattern, Multithreading, Event-Driven Architecture.
 
 ## How to Run
 1. **Prerequisites**: Ensure **MongoDB** is running locally on port `27017`.
@@ -40,7 +41,7 @@ This project demonstrates core backend engineering concepts including **Multithr
 
 ## Future Improvements
 - [ ] Migrate password storage to use **BCrypt hashing**.
-- [ ] Implement **Producer-Consumer** queue for better load handling.
+- [x] Implement **Producer-Consumer** queue for better load handling.
 - [ ] Add **Unit Tests** (JUnit 5) for the detection rules.
 - [ ] Transition dashboard to a **Web Interface** (React/Spring Boot).
 

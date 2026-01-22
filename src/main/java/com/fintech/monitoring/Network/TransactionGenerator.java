@@ -9,7 +9,7 @@ import org.bson.Document;
 
 import java.time.LocalDateTime;
 import java.util.Random;
-import java.util.ArrayList;
+
 import java.util.List;
 
 public class TransactionGenerator implements Runnable {
