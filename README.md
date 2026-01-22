@@ -28,7 +28,7 @@ This project demonstrates core backend engineering concepts including **Multithr
 1. **Prerequisites**: Ensure **MongoDB** is running locally on port `27017`.
 2. **Clone the Repository**:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/FinGuard.git
+   git clone https://github.com/Sooryachandiran-git/FinGuard.git
    ```
 3. **Build the Project**:
    ```bash
