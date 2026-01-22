@@ -1,7 +1,7 @@
 package com.fintech.monitoring.Network;
 
-import com.fintech.monitoring.Anomaly_Detection.AnomalyDetector;
 import com.mongodb.client.MongoClients;
+import com.fintech.monitoring.Anamoly_Detection.AnomalyDetector;
 import com.mongodb.client.MongoClient;
 import com.mongodb.client.MongoDatabase;
 import com.mongodb.client.MongoCollection;
@@ -44,9 +44,7 @@ public class TransactionGenerator implements Runnable {
                 System.out.println("Inserted transaction: " + txn.toJson());
 
                 // Call anomaly detector
-                List<Document> txnList = new ArrayList<>();
-                txnList.add(txn); // analyze only the latest transaction
-                detector.startThread(txnList);
+                detector.addTransaction(txn); // Adds to queue
 
                 Thread.sleep(2000); // 2 seconds delay
             }
