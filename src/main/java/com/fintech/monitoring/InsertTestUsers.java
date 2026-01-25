@@ -8,7 +8,7 @@ import org.bson.Document;
 
 public class InsertTestUsers {
     public static void main(String[] args) {
-        String mongoUri = "mongodb+srv://12b23sooryachandirang_db_user:pxAsbmdUr7yACOST@banking.crc6nyy.mongodb.net/?retryWrites=true&w=majority";
+        String mongoUri = "mongodb://localhost:27017";
         try (MongoClient client = MongoClients.create(mongoUri)) {
             MongoDatabase database = client.getDatabase("fintech_monitoring");
             MongoCollection<Document> users = database.getCollection("users");

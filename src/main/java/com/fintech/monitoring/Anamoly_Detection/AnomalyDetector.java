@@ -92,7 +92,7 @@ public class AnomalyDetector {
         analysisLogCollection.insertOne(analysisLog);
 
         if (isAnomalous) {
-            System.out.println("⚠️ ANOMALY DETECTED: " + transactionId + " Reason: " + reasonBuilder);
+            System.out.println("! ANOMALY DETECTED: " + transactionId + " Reason: " + reasonBuilder);
         }
     }
 }
